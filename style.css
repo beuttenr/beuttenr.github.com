@@ -1,0 +1,335 @@
+/* =========================
+   COLORS AND BASIC SETTINGS
+   ========================= */
+
+:root {
+    --black: #111111;
+    --dark-gray: #333333;
+    --gray: #777777;
+    --light-gray: #eeeeee;
+    --white: #ffffff;
+}
+
+/* Removes default browser spacing. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Controls the overall website appearance. */
+body {
+    background: var(--white);
+    color: var(--black);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: var(--black);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   HEADER AND NAVIGATION
+   ========================= */
+
+header {
+    background: var(--white);
+    border-bottom: 2px solid var(--black);
+    padding: 24px 6%;
+}
+
+.nav-container {
+    align-items: center;
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+/* =========================
+   GENERAL PAGE LAYOUT
+   ========================= */
+
+main {
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 0 6%;
+}
+
+.page-content {
+    min-height: 75vh;
+    padding: 90px 0;
+}
+
+.section-heading {
+    border-bottom: 2px solid var(--black);
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+}
+
+.section-number {
+    color: var(--gray);
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.15;
+}
+
+/* The homepage title is kept on one line on larger screens. */
+h1 {
+    font-size: clamp(2.4rem, 5vw, 4.8rem);
+    letter-spacing: -0.06em;
+    white-space: nowrap;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-top: 8px;
+}
+
+h3 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 18px;
+    max-width: 700px;
+}
+
+/* =========================
+   HOMEPAGE
+   ========================= */
+
+.hero {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 78vh;
+}
+
+.hero-subtitle {
+    color: var(--dark-gray);
+    font-size: 1.3rem;
+    margin: 28px 0;
+    max-width: 700px;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.button {
+    background: var(--white);
+    border: 2px solid var(--black);
+    display: inline-block;
+    font-weight: bold;
+    padding: 12px 20px;
+}
+
+.button:hover {
+    background: var(--black);
+    color: var(--white);
+    text-decoration: none;
+}
+
+.button.dark {
+    background: var(--black);
+    color: var(--white);
+}
+
+.button.dark:hover {
+    background: var(--white);
+    color: var(--black);
+}
+
+/* =========================
+   CONTENT GRIDS
+   ========================= */
+
+.about-grid,
+.contact-grid {
+    display: grid;
+    gap: 60px;
+    grid-template-columns: 1fr 1fr;
+}
+
+.project-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.skills-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.about-label,
+.contact-label,
+.project-type {
+    color: var(--gray);
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.about-label {
+    margin-bottom: 8px;
+}
+
+/* =========================
+   PROJECT CARDS AND SKILLS
+   ========================= */
+
+.project-card {
+    border: 2px solid var(--black);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 300px;
+    padding: 28px;
+}
+
+.project-card:hover {
+    background: var(--light-gray);
+}
+
+.project-type {
+    margin-bottom: 20px;
+}
+
+.project-tools {
+    color: var(--dark-gray);
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+
+.project-link {
+    display: inline-block;
+    font-weight: bold;
+    margin-top: 20px;
+    text-decoration: underline;
+}
+
+.skill-group {
+    border-top: 2px solid var(--black);
+    padding-top: 18px;
+}
+
+.skill-group ul,
+.contact-list {
+    list-style: none;
+}
+
+.skill-group li {
+    border-bottom: 1px solid var(--light-gray);
+    padding: 8px 0;
+}
+
+/* =========================
+   RESUME AND CONTACT
+   ========================= */
+
+.resume-box {
+    align-items: center;
+    border: 2px solid var(--black);
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+    padding: 32px;
+}
+
+.contact-list li {
+    border-bottom: 1px solid var(--black);
+    padding: 14px 0;
+}
+
+.contact-label {
+    display: block;
+    font-size: 0.8rem;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    color: var(--gray);
+    display: flex;
+    font-size: 0.9rem;
+    gap: 20px;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 30px 6%;
+}
+
+/* =========================
+   MOBILE LAYOUT
+   ========================= */
+
+@media (max-width: 700px) {
+    .nav-container,
+    .resume-box,
+    footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    .page-content {
+        padding: 70px 0;
+    }
+
+    /* Allows the title to wrap on small screens. */
+    h1 {
+        font-size: clamp(2.4rem, 12vw, 4rem);
+        white-space: normal;
+    }
+
+    .about-grid,
+    .contact-grid,
+    .project-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
