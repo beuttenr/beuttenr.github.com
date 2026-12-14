@@ -7,8 +7,8 @@
 </head>
 
 <body>
-  <h1>The Website Title</h1>
-  <p>Welcome to my website! More to come soon.</p>
+  <h1>R. Beuttenmuller Portfolio</h1>
+  <p>Repository for my website.</p>
 </body>
 
 </html>
